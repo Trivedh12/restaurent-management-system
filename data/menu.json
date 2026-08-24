@@ -1,0 +1,213 @@
+[
+    {
+        "item_id": 1,
+        "name": "Chicken 65",
+        "price": 210.0,
+        "category": "Starters",
+        "option_type": null,
+        "option_args": []
+    },
+    {
+        "item_id": 2,
+        "name": "Gobi Manchurian",
+        "price": 150.0,
+        "category": "Starters",
+        "option_type": null,
+        "option_args": []
+    },
+    {
+        "item_id": 3,
+        "name": "Masala Papad",
+        "price": 40.0,
+        "category": "Starters",
+        "option_type": null,
+        "option_args": []
+    },
+    {
+        "item_id": 4,
+        "name": "Paneer Butter Masala",
+        "price": 220.0,
+        "category": "Main Course",
+        "option_type": null,
+        "option_args": []
+    },
+    {
+        "item_id": 5,
+        "name": "Dal Tadka",
+        "price": 160.0,
+        "category": "Main Course",
+        "option_type": null,
+        "option_args": []
+    },
+    {
+        "item_id": 6,
+        "name": "Veg Biryani",
+        "price": 160.0,
+        "category": "Biryani",
+        "option_type": "biryani",
+        "option_args": [
+            160,
+            260,
+            380,
+            650
+        ]
+    },
+    {
+        "item_id": 7,
+        "name": "Chicken Biryani",
+        "price": 180.0,
+        "category": "Biryani",
+        "option_type": "biryani",
+        "option_args": [
+            180,
+            300,
+            450,
+            800
+        ]
+    },
+    {
+        "item_id": 8,
+        "name": "Mutton Biryani",
+        "price": 260.0,
+        "category": "Biryani",
+        "option_type": "biryani",
+        "option_args": [
+            260,
+            420,
+            620,
+            1100
+        ]
+    },
+    {
+        "item_id": 9,
+        "name": "Butter Naan",
+        "price": 35.0,
+        "category": "Breads",
+        "option_type": "bread",
+        "option_args": [
+            35
+        ]
+    },
+    {
+        "item_id": 10,
+        "name": "Plain Naan",
+        "price": 25.0,
+        "category": "Breads",
+        "option_type": "bread",
+        "option_args": [
+            25
+        ]
+    },
+    {
+        "item_id": 11,
+        "name": "Garlic Naan",
+        "price": 45.0,
+        "category": "Breads",
+        "option_type": "bread",
+        "option_args": [
+            45
+        ]
+    },
+    {
+        "item_id": 12,
+        "name": "Tandoori Roti",
+        "price": 20.0,
+        "category": "Breads",
+        "option_type": "bread",
+        "option_args": [
+            20
+        ]
+    },
+    {
+        "item_id": 13,
+        "name": "Margherita Pizza",
+        "price": 180.0,
+        "category": "Pizza",
+        "option_type": "pizza",
+        "option_args": [
+            180,
+            280,
+            380
+        ]
+    },
+    {
+        "item_id": 14,
+        "name": "Farmhouse Pizza",
+        "price": 220.0,
+        "category": "Pizza",
+        "option_type": "pizza",
+        "option_args": [
+            220,
+            340,
+            460
+        ]
+    },
+    {
+        "item_id": 15,
+        "name": "Jeera Rice",
+        "price": 90.0,
+        "category": "Rice",
+        "option_type": "rice",
+        "option_args": [
+            90,
+            160
+        ]
+    },
+    {
+        "item_id": 16,
+        "name": "Veg Fried Rice",
+        "price": 120.0,
+        "category": "Rice",
+        "option_type": "rice",
+        "option_args": [
+            120,
+            200
+        ]
+    },
+    {
+        "item_id": 17,
+        "name": "Gulab Jamun",
+        "price": 60.0,
+        "category": "Desserts",
+        "option_type": null,
+        "option_args": []
+    },
+    {
+        "item_id": 18,
+        "name": "Vanilla Ice Cream",
+        "price": 40.0,
+        "category": "Desserts",
+        "option_type": "scoop",
+        "option_args": [
+            40
+        ]
+    },
+    {
+        "item_id": 19,
+        "name": "Cold Coffee",
+        "price": 90.0,
+        "category": "Beverages",
+        "option_type": null,
+        "option_args": []
+    },
+    {
+        "item_id": 20,
+        "name": "Fresh Lime Soda",
+        "price": 60.0,
+        "category": "Beverages",
+        "option_type": "drink",
+        "option_args": [
+            60,
+            100,
+            170
+        ]
+    },
+    {
+        "item_id": 21,
+        "name": "Masala Chai",
+        "price": 30.0,
+        "category": "Beverages",
+        "option_type": null,
+        "option_args": []
+    }
+]

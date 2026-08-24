@@ -1,0 +1,146 @@
+[
+    {
+        "order_id": 1001,
+        "items": [
+            {
+                "name": "Mutton Biryani",
+                "variant": "Jumbo",
+                "quantity": 1,
+                "unit_price": 1100.0,
+                "subtotal": 1100.0
+            },
+            {
+                "name": "Cold Coffee",
+                "variant": null,
+                "quantity": 2,
+                "unit_price": 90.0,
+                "subtotal": 180.0
+            },
+            {
+                "name": "Margherita Pizza",
+                "variant": "Large",
+                "quantity": 1,
+                "unit_price": 380.0,
+                "subtotal": 380.0
+            },
+            {
+                "name": "Vanilla Ice Cream",
+                "variant": "2 Scoops",
+                "quantity": 1,
+                "unit_price": 80,
+                "subtotal": 80
+            },
+            {
+                "name": "Gobi Manchurian",
+                "variant": null,
+                "quantity": 2,
+                "unit_price": 150.0,
+                "subtotal": 300.0
+            },
+            {
+                "name": "Garlic Naan",
+                "variant": "4 Pieces",
+                "quantity": 1,
+                "unit_price": 180,
+                "subtotal": 180
+            }
+        ],
+        "subtotal": 2220.0,
+        "discount": 222.0,
+        "after_discount": 1998.0,
+        "service_charge": 99.9,
+        "extra_charges": 10.0,
+        "gst": 105.4,
+        "grand_total": 2213.3,
+        "payment_method": "CASH",
+        "payment_status": "PAID",
+        "timestamp": "09-08-2026 06:00 PM"
+    },
+    {
+        "order_id": 1002,
+        "items": [
+            {
+                "name": "Jeera Rice",
+                "variant": "Full",
+                "quantity": 1,
+                "unit_price": 160.0,
+                "subtotal": 160.0
+            }
+        ],
+        "subtotal": 160.0,
+        "discount": 0.0,
+        "after_discount": 160.0,
+        "service_charge": 8.0,
+        "extra_charges": 10.0,
+        "gst": 8.9,
+        "grand_total": 186.9,
+        "payment_method": "CARD",
+        "payment_status": "PAID",
+        "timestamp": "09-08-2026 06:02 PM"
+    },
+    {
+        "order_id": 1003,
+        "items": [
+            {
+                "name": "Garlic Naan",
+                "variant": "6 Pieces",
+                "quantity": 1,
+                "unit_price": 270,
+                "subtotal": 270
+            },
+            {
+                "name": "Veg Biryani",
+                "variant": "Full",
+                "quantity": 1,
+                "unit_price": 260.0,
+                "subtotal": 260.0
+            }
+        ],
+        "subtotal": 530.0,
+        "discount": 0.0,
+        "after_discount": 530.0,
+        "service_charge": 26.5,
+        "extra_charges": 10.0,
+        "gst": 28.33,
+        "grand_total": 594.83,
+        "payment_method": "UPI",
+        "payment_status": "PAID",
+        "timestamp": "09-08-2026 06:02 PM"
+    },
+    {
+        "order_id": 1004,
+        "items": [
+            {
+                "name": "Chicken Biryani",
+                "variant": "Jumbo",
+                "quantity": 1,
+                "unit_price": 800.0,
+                "subtotal": 800.0
+            },
+            {
+                "name": "Butter Naan",
+                "variant": "4 Pieces",
+                "quantity": 1,
+                "unit_price": 140,
+                "subtotal": 140
+            },
+            {
+                "name": "Paneer Butter Masala",
+                "variant": null,
+                "quantity": 1,
+                "unit_price": 220.0,
+                "subtotal": 220.0
+            }
+        ],
+        "subtotal": 1160.0,
+        "discount": 0.0,
+        "after_discount": 1160.0,
+        "service_charge": 58.0,
+        "extra_charges": 10.0,
+        "gst": 61.4,
+        "grand_total": 1289.4,
+        "payment_method": "UPI",
+        "payment_status": "PAID",
+        "timestamp": "11-08-2026 12:45 PM"
+    }
+]
